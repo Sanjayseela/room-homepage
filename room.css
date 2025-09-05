@@ -1,0 +1,156 @@
+ body {
+      font-family: sans-serif;
+      line-height: 1.6rem;
+      position: relative;
+      margin-left: 0px;
+      margin-top: 0;
+      height: 10px;
+      width:800px; 
+        
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 0px;
+  background-color: #fff;
+  align-items: center;
+  margin-left: 0px;
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  display:block;
+ 
+}
+
+.nav-overlay {
+      position: absolute;
+      top: 20px;
+      display: flex;
+      align-items: center;
+      margin-left: 50px;
+      gap: 40px;
+      color: aliceblue;
+    }
+
+    .nav-overlay h1 {
+      margin-left: 10px;
+      margin-top: 0px;
+    }
+
+    .nav-overlay a {
+      color: rgb(240, 232, 232);
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 20px;
+    
+    }
+
+     .discover h1 {
+      position: absolute;
+       font-size: 50px;
+       margin-bottom: 20px;
+       width:600px;
+       line-height: 3rem;
+       margin-left: 115%;
+       margin-top: -460px;
+     }
+
+     .discover p{
+      position: absolute;
+      font-size: 12px;
+      line-height: 2.5;
+      margin-left: 116%;
+      margin-top: -350px;
+      width:500px;
+    }
+
+.shop-arrow{
+display:flex;
+position:absolute;
+flex-direction:row;
+justify-content:center;
+width:400px;
+margin-left:950px;
+margin-top:-200px;
+
+}
+
+.shop-arrow img {
+   position:absolute;
+   margin-left:10px;
+   top:50px;
+   left:130px;
+   height:20px;
+   width:180px;
+
+}
+    .image-row {
+      display: flex;
+      justify-content: space-between;
+      width: 600px;
+      height: 300px;
+    }
+
+    .image-row img {
+      margin-right: 100%;
+    }
+
+    .navigation-arrows {
+   position: absolute;
+   display: block;
+   width: 0px;
+    }
+
+    .navigation-arrows .left{
+
+position: absolute;
+display:flex;
+justify-content:center;
+border-radius:30%;
+background:black;
+margin-top:-380px ;
+margin-left:800px ;
+width: 140px;
+height:80px;
+cursor: pointer;
+}
+
+   .navigation-arrows .right{
+ position: absolute;
+ display:flex;
+ justify-content:center;
+ background-color: rgb(31, 94, 32);
+ border-radius:30%;
+ margin-top:-380px ;
+ margin-left:940px ;
+ height:80px;
+ width: 135px;
+ cursor: pointer;
+}
+
+
+.furniture{
+  text-align: left;
+    }
+    .furniture h3{
+    position: absolute;
+    font-size:30px;
+    margin-top: -260px;
+    margin-left: 550px;
+    margin-bottom:10px ;
+    width:400px;
+    }
+
+ .furniture p{
+  position: absolute;
+  font-size: 12px;
+  line-height: 2;
+  max-width: 800px;
+  margin: 0 auto;
+  margin-top: -210px;
+  margin-left: 550px;
+  width: 500px;
+ }
